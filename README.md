@@ -1,6 +1,6 @@
 # Power Plant Dispatch Planning Tool
 
-A lightweight Python web application prototyping a time-resolved power plant dispatch simulator for a realistic German supply area (≥ ~5,000 GWh/year). Developed for the course *Sustainable Energy Systems* (Master Automation & IT, TH Köln, Campus Gummersbach).
+A lightweight Python web application prototyping a time-resolved power plant dispatch simulator for a realistic German supply area. Developed for the course *Sustainable Energy Systems* (Master Automation & IT, TH Köln, Campus Gummersbach).
 
 The tool is framed from the perspective of an **energy service provider** (utility/supplier holding consumer and generator contracts and trading on electricity markets), while treating grid operator (TSO) balancing energy as an external mechanism triggered whenever actual demand or generation deviates from plan. Detailed electrical grid topology and power flow calculations are out of scope.
 
@@ -24,12 +24,9 @@ dispatch_scheduler/
 
 ---
 
-## Team Workflow
+## Documentation
 
-1. Review the course scope in [docs/project_assignment.md](./docs/project_assignment.md).
-2. Pick a work package from [docs/functional_requirements.md](./docs/functional_requirements.md).
-3. Follow the spec-writing process in [docs/README.md](./docs/README.md) to break your work package into concrete, implementation-ready specs under `docs/specs/`.
-4. Use the finalized specs together with [AGENTS.md](./AGENTS.md) to guide implementation with our AI development workflow.
+This project follows a **spec-driven development** approach, breaking the requirements down into focused, implementation-ready specifications before writing code. See [docs/README.md](./docs/README.md) for the documentation layout, team workflow, and spec-writing guidelines.
 
 ---
 

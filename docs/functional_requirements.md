@@ -1,7 +1,7 @@
 # Functional Requirements — Power Plant Dispatch Planning Tool (Draft v0.3)
 
 > **Status:** Early Draft — High-Level Breakdown for Team Division
-> **Goal:** Decompose [project_assignment.md](./project_assignment.md) into clear, broad work packages that classmates can divide, study, and refine in detail later.
+> **Goal:** Decompose [project_assignment.md](./project_assignment.md) into clear, broad work packages that team members can divide, study, and refine in detail later.
 > **Perspective:** A lightweight Python web app prototyped for an **energy service provider** (a utility/supplier that has contracts with consumers, may own power plants or buy from generators, and trades on the power market). The grid operator (TSO) is treated as an external actor that steps in automatically whenever balancing power is needed.
 > **Out of Scope:** Detailed power grid layout/topology and electrical power flow calculations.
 

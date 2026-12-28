@@ -1,6 +1,6 @@
 # Documentation & Spec-Driven Workflow
 
-This folder organizes all requirements and specifications for the **Power Plant Dispatch Planning Tool**. We follow a lightweight **spec-driven workflow** so classmates can study and divide work independently, agree on clean interfaces, and hand well-defined specs to AI coding agents for implementation.
+This folder organizes all requirements and specifications for the **Power Plant Dispatch Planning Tool**. We follow a lightweight **spec-driven workflow** so team members can study and divide work independently, agree on clean interfaces, and hand well-defined specs to AI coding agents for implementation.
 
 ---
 
