@@ -1,0 +1,119 @@
+# Research tasks 
+
+- [x] Understand TSO responsibilities and legal obligations
+- [x] Understand electricity market participants and their interactions
+- [x] Understand balancing groups and scheduling responsibilities
+- [-] Understand long-term, day-ahead and intraday scheduling
+- [-] Understand balancing energy and reserve markets
+- [ ] Select a realistic German supply area
+- [ ] Establish system boundaries, inputs and outputs
+- [ ] Define and decompose functional requirements
+- [ ] Establish acceptance criteria and approve architecture
+
+### Basic terms (participants of the market and the electric system)
+
+- **Transmission System Operator (TSO)**: Operates the extra-high-voltage grid (220/380 kV). There are four in Germany. Large conventional power plants and large renewable energy plants are connected to this grid. Large batteries can be too.
+- **Distribution System Operator (DSO)**: Operates the medium-voltage grid (< 220 kV>). Connect households, businesses, and most **decentralized smaller renewables** (rooftop PV, small wind).
+- **Generator / Plant Operator**: Operates power plants (conventional or renewable), **decides when to produce** based on costs and market prices, and **submits binding 15-minute generation schedules** (Fahrpläne) to the TSO.
+- **Trader**: Buys and sells bulk electricity on wholesale exchanges (like EEX or EPEX SPOT) or via bilateral contracts with producers and wholesalers.
+- **Supplier**: Procures electricity (via own plants or wholesale trading) and sells it to end customers (households, industry), **handling metering**, contracting, and billing.
+- **Balancing Responsible Party (BRP) / Bilanzkreisverantwortlicher (BKV)**: Manages a **Balancing Group** (Bilanzkreis), which can be understood as a virtual energy account. Every single feed-in point and consumption meter in Germany must belong to a Bilanzkreis. The BKV is legally and financially responsible for ensuring that **total feed-ins equal total withdrawals** in their group for **every 15-minute interval**.
+- **Regulator:** Government authority overseeing everything.
+
+The most important thing to keep in mind is that the participants operate in different timeframes. Generators, suppliers, and balancing groups operate in discrete 15-minute blocks. In contrast, TSOs and DSOs operate continuously in real time. The first group tries to balance the group on paper, but in the end, it's the TSO who has to balance the grid and activates balancing energy from balancing responsible parties.
+
+## TSO responsibilies and obligations
+
+According to the law (Energiewirtschaftsgesetz), the TSO operates the high-voltage grid, making it available for plant operators and suppliers. They also have to guarantee grid stability and power delivery even when the generators or consumers don't act as planned.
+
+The actions a TSO implements when the frequency fluctuates is better described in the following section. For now, the summary according to the EnWG is:
+
+- Section 13a compensation and adjustments whenever redispatch is required. The TSO might need a plant to increase or decrease the active power injected to the grid, which can be expensive for the plant operator or cheaper (if it has to slow down and saves fuel).
+- Section 13b refers to prevent power plants scheduled for decommissioning to do so. If the plant is important to keep as reserve, the TSO might ask the operator to remain like that and compensate them for the costs of remaining operating.
+- Section 13d describes the "Grid Reserve". This is related to section 13b and are the plants used to solve congestion. These plants are slow, so they can't be used for primary control.
+- Section 13e defines "Capacity Reserve", which is the real reserve for emergencies and does not participate in the electricity market. They should provide 2 GW of total capacity across Germany and be ready to kick in when required. They are paid a fee for being available and have contracts directly with TSOs.
+- Section 13k mentions "use instead of curtailment". It describes "controllable loads", which can be estimated and scheduled to reduce active power generation. If says it's related to electricity-related bottlenecks. This is out of the scope of the project.
+- Section 13l should not enter the project. It mentions inertia control and short-circuit power, which is grid-related and hence, out of scope. Also, it's about real time control, not scheduling.
+
+### Energy balancing
+
+A distinction is made between the terms balancing services, balancing capacity, and balancing energy. Balancing services is the general term for balancing capacity and balancing energy. Balancing capacity describes the availability of capacity for system stabilization, and balancing energy is the actual amount of energy activated and utilized in the event of frequency deviations.
+
+There are three types of balancing services in Germany:
+
+- **FCR (frequency containment reserve)**: It's the fastest, within 30 seconds. It's temporary. There is a market for this service, called the **capacity market**.
+- **aFRR (automatic frequency restoration reserve)**: It has to be deployed within a maximum of 5 minutes. The FCR helps to estimate the deficit or surplus and the corresponding mFRR (positive or negative) activates. These providers operate in the aFRR energy market.
+- **mFRR (manual frequency restoration reserve)**: It has to be fully delivered in 12.5 minutes. Also distinguishes between positive and negative correction actiones. These providers operate in the mFRR energy market.
+
+An example of activation of balancing energy could be the following one:
+
+Köln is under the control of TSO Amprion. An example balancing group manager is RheinEnergie. So, RheinEnergie should plan a day ahead how to cover the expected demand of its users. They plan in 15-minute windows, deciding where to buy or sell the amount of energy they expect to need or produce. In case they want to buy, they could either contact a producer directly or trade on the day ahead market. This plan is sent to the TSO.
+
+The next day, the forecasts might deviate from the plan, so RheinEnergie can sell or buy additional energy in the intraday market. If the difference between planned and actual consumption is still not balanced, the TSO activates balancing energy.
+
+Depending on the deviation, different types of balancing energy activates, but in the end, if they are not enough, there is another layer called the "Capacity Reserve", which are standby power plants kept aside specifically for emergencies.
+
+The final stage is load shedding.
+
+The project lives in the first two stages: market and balancing energy. Both day ahead and intraday can be simulated, and balancing energy can be modelled simply as a block energy purchase at a premium price. No need to also model the reserve market.
+
+In case of a **surplus** instead of deficit, the BKV tries to sell the excess energy in the markets. In case there are no buyers, they can also pay a "cost of disposal" to get rid of the energy. This can be done with battery operators, pumped-hydro plants, or even another generator willing to shut down temporarily.
+
+In case the group balancing manager can't get rid of the surplus energy, the TSO also activates control energy but to throttle down first level plants or activate storage or flexible loads (the same ones the manager can try to sell the excess to). Then, the last resort is generation shedding.
+
+## Electricity market
+
+Spot means immediate trade or acquisition of energy. It doesn't mean short-term. However, for the energy market, it means trading energy that will be consumed in the next day or even in the next minute.
+
+Key components:
+
+- buyer
+- seller
+- order
+- order book
+- reference price (market clearing price - MCP)
+- delivery period
+- supply curve
+- demand curve
+
+The buyers and sellers send orders, that are quantities of energy they want to buy or sell, at a specific price. The order book is a list of all orders, and for the day ahead market, it's open until 12:00pm CET of the day before the delivery day. At that time, the MCP is calculated by crossing the demand and supply curves.
+
+One important detail is that the MCP is limited to a range between the highest sale price and the lowest purchase price. This raises some questions:
+
+Do clearing houses or markets validate minimum values for prices or quantities? Do they validate every order?
+
+The day ahead market works with a single reference price per delivery period. The Epexspot website says the delivery period is one hour, or at least that the demand and supply curves are calculated per hour for the next day. Is this correct?
+
+In the day ahead market, orders are not matched one to one. The clearing house simply matches volumes, which come from the orders.
+
+The intraday market also allows auction, though it's not clear the anticipation of it or the duration of the auction. What's clear is that in this market orders can be matched one to one, and they are usually binding in periods of 15 minutes, 30 minutes or 1 hour.
+
+Another important detail is energy can be traded even in the minute previous to delivery.
+
+One question: is the price for the continuous intraday trading the same calculated the day ahead or is it something different? The website mentions that intraday auctions can set the reference price for the day or the next one, but it depends on the timing. What is the default?
+
+### Merit order and marginal cost
+
+The producers interested in selling energy in the market are sorted from the cheapest to more expensive. Each producer should calculate their marginal cost, which indicates how much it costs a producer to generate one additional MWh of electricity.
+
+Depending on the demand curve, not all of the producers will have to step in and generate energy. This is what makes it possible to have varying prices across the day, and allows the cheapest producers to be more profitable. In theory, this also incetivizes the producer to reduce their marginal cost to remain competitive.
+
+### Long-term contracts
+
+In order to secure power availability, power plant operators and traders sign contracts with suppliers. That way they have secured revenue, and the supplier has secured energy supply.
+
+The price in these contracts can come from Exchange Futures (e.g., EEX) or Bilateral / OTC Contracts & PPAs (Power Purchase Agreements).
+
+This is where the "buy or make" decision comes in. A plant operator that knows what they have to deliver can decide to keep their plants off whenever the market offers better prices, for example PV in Summer.
+
+For the purpose of scheduling, a long-term contract is simply a known quantity of energy that has to be delivered at a certain price. It should not be negotiated in the market from the BKV point of view. They count on the agreed power delivery, however it could be modelled from the point of view of the plant operator as a negotiation with the market.
+
+# TODO
+
+- [ ] Update functional requirements specifying we are a TSO. The scheduling tool could help them simulate when balancing energy might be required, though the simulator could also come in handy for balancing group managers. Anyway, the professor said it should be a TSO. Keep the requirements grounded to the following one, no matter who the user is: **a simulator of dispatch scheduling**.
+
+# References
+
+Course slides
+https://www.epexspot.com/en/basicspowermarket
+https://www.regelleistung.net/en-us/Basics-of-balancing-services/What-are-balancing-services
