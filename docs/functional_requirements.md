@@ -2,14 +2,14 @@
 
 > **Status:** Early Draft — High-Level Breakdown for Team Division
 > **Goal:** Decompose [project_assignment.md](./project_assignment.md) into clear, broad work packages that team members can divide, study, and refine in detail later.
-> **Perspective:** A lightweight Python web app prototyped for an **energy service provider** (a utility/supplier that has contracts with consumers, may own power plants or buy from generators, and trades on the power market). The grid operator (TSO) is treated as an external actor that steps in automatically whenever balancing power is needed.
+> **Perspective:** A lightweight Python web app prototyped for a **TSO**.
 > **Out of Scope:** Detailed power grid layout/topology and electrical power flow calculations.
 
 ---
 
 ## 0. Shared Basics (Team-Wide)
 
-Before coding starts, the team only needs a few shared conventions so everyone's parts fit together later:
+Before coding starts, the team needs a few shared conventions so everyone's parts fit together later:
 - **Time step & period:** 1 full representative year (initial target: 15-minute intervals, matching German standards — to be confirmed once everyone studies their data).
 - **Same reference year:** Load data, weather/renewable data, and market data (if historical) should come from the same year so seasons and weather line up.
 - **Simple data handoff:** Each part should save or return data in a simple, agreed format (e.g., CSV, SQLite, or Python tables/DataFrames).
@@ -94,8 +94,8 @@ Before coding starts, the team only needs a few shared conventions so everyone's
 
 **What it covers:**
 - Model what happens when actual demand or generation differs from what was planned ahead of time (for example: demand forecast errors, sudden peaks, supplier non-delivery, or unexpected drops in wind/solar).
-- Clearly show the difference between **planned dispatch** (scheduled in advance) and **activated balancing energy** (backup power supplied by the grid operator/TSO to keep the system balanced).
-- Help the service provider estimate when balancing energy is triggered and what financial risk/cost those mismatches create.
+- Clearly show the difference between **planned dispatch** (scheduled in advance) and **activated balancing energy** (backup power supplied by the TSO to keep the system balanced).
+- Estimate when balancing energy is triggered and what cost those mismatches create.
 
 **Expected Outputs:**
 - Logic that compares planned schedule vs. actual delivery and computes required balancing energy and estimated imbalance cost.
