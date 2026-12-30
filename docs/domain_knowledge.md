@@ -3,7 +3,7 @@
 - [x] Understand TSO responsibilities and legal obligations
 - [x] Understand electricity market participants and their interactions
 - [x] Understand balancing groups and scheduling responsibilities
-- [-] Understand long-term, day-ahead and intraday scheduling
+- [X] Understand long-term, day-ahead and intraday scheduling
 - [-] Understand balancing energy and reserve markets
 - [ ] Select a realistic German supply area
 - [ ] Establish system boundaries, inputs and outputs
@@ -41,9 +41,9 @@ A distinction is made between the terms balancing services, balancing capacity, 
 
 There are three types of balancing services in Germany:
 
-- **FCR (frequency containment reserve)**: It's the fastest, within 30 seconds. It's temporary. There is a market for this service, called the **capacity market**.
-- **aFRR (automatic frequency restoration reserve)**: It has to be deployed within a maximum of 5 minutes. The FCR helps to estimate the deficit or surplus and the corresponding mFRR (positive or negative) activates. These providers operate in the aFRR energy market.
-- **mFRR (manual frequency restoration reserve)**: It has to be fully delivered in 12.5 minutes. Also distinguishes between positive and negative correction actiones. These providers operate in the mFRR energy market.
+- **FCR (frequency containment reserve)**: It's the fastest, within 30 seconds. It's temporary. There is a market for this service, called the **capacity market**. This is the primary reserve.
+- **aFRR (automatic frequency restoration reserve)**: It has to be deployed within a maximum of 5 minutes. The FCR helps to estimate the deficit or surplus and the corresponding mFRR (positive or negative) activates. These providers operate in the aFRR energy market. This is the secondary reserve.
+- **mFRR (manual frequency restoration reserve)**: It has to be fully delivered in 12.5 minutes. Also distinguishes between positive and negative correction actiones. These providers operate in the mFRR energy market. This is the tertiary reserve.
 
 An example of activation of balancing energy could be the following one:
 
@@ -78,19 +78,17 @@ Key components:
 
 The buyers and sellers send orders, that are quantities of energy they want to buy or sell, at a specific price. The order book is a list of all orders, and for the day ahead market, it's open until 12:00pm CET of the day before the delivery day. At that time, the MCP is calculated by crossing the demand and supply curves.
 
-One important detail is that the MCP is limited to a range between the highest sale price and the lowest purchase price. This raises some questions:
+This calculation is done in blocks of 15 minutes. Before October 2025, it was done in blocks of one hour. This is a change that came from the EU regulation to align the day ahead and intraday markets. Before that date, generators had to fix their generation after the day-ahead market closed it in the intraday market. Now, both markets operate in the same timeframe.
 
-Do clearing houses or markets validate minimum values for prices or quantities? Do they validate every order?
-
-The day ahead market works with a single reference price per delivery period. The Epexspot website says the delivery period is one hour, or at least that the demand and supply curves are calculated per hour for the next day. Is this correct?
+One important detail is that the MCP is limited to a range between the highest sale price and the lowest purchase price. Clearing houses impose minimum order values for prices and quantities (0.1 MW and 0.1 €/MWh). In case of extreme deficit of generation, there is a second auction with modified top prices to try to cover the needs of the market. In case this doesn't work, there would not be MCP and everybody has to purchase energy directly in the intraday market, or rely on the TSO reserve capacity to cover the needs. 
 
 In the day ahead market, orders are not matched one to one. The clearing house simply matches volumes, which come from the orders.
 
-The intraday market also allows auction, though it's not clear the anticipation of it or the duration of the auction. What's clear is that in this market orders can be matched one to one, and they are usually binding in periods of 15 minutes, 30 minutes or 1 hour.
+The intraday market also allows auction, but it works mostly with continuous trading orders. In this market, orders can be matched one to one, and they are usually binding in periods of 15 minutes, 30 minutes or 1 hour. Another important detail is energy can be traded even in the minute previous to delivery.
 
-Another important detail is energy can be traded even in the minute previous to delivery.
+Once the day ahead auction closes, the reference price rules only the traded volume. After this, the intraday market opens, and the prices start varying again. There might be intraday auctions to set a reference price for a part of the day or the entire day, but that only applies to negotiations for delivery within the day excluding what was traded in the day ahead auction.
 
-One question: is the price for the continuous intraday trading the same calculated the day ahead or is it something different? The website mentions that intraday auctions can set the reference price for the day or the next one, but it depends on the timing. What is the default?
+As the prices vary per availability of renewables or a dispatchable plant anticipating a problem, we need a randomizer to simulate the price fluctuations according to the conditions we decide to model.
 
 ### Merit order and marginal cost
 
@@ -107,6 +105,10 @@ The price in these contracts can come from Exchange Futures (e.g., EEX) or Bilat
 This is where the "buy or make" decision comes in. A plant operator that knows what they have to deliver can decide to keep their plants off whenever the market offers better prices, for example PV in Summer.
 
 For the purpose of scheduling, a long-term contract is simply a known quantity of energy that has to be delivered at a certain price. It should not be negotiated in the market from the BKV point of view. They count on the agreed power delivery, however it could be modelled from the point of view of the plant operator as a negotiation with the market.
+
+### Fahrplan
+
+Once the day-ahead prices have been defined and the generators know their commitments, they submit a schedule (Fahrplan in German) to the TSO. This schedule indicates how much energy they plan to generate in each **15-minute interval** of the next day.
 
 ## Demand and generation characteristics
 
@@ -133,6 +135,45 @@ The residual load is what remains after subtracting the renewable generation fro
 Residual Load(t) = Total Demand(t) − PV(t) − Wind(t)
 
 A positive residual load must be covered by dispatchable power plants, storage, or by importing. A negative residual load must be covered by exporting or storage.
+
+### Marginal cost calculation
+
+We can apply the following formula to calculate the short-run marginal cost (SRMC) for a power plant: 
+
+$$
+SRMC = \frac{P_{fuel}}{\eta_{el}} + \frac{P_{CO2} \cdot EF_{fuel}}{\eta_{el}} + C_{VOM}
+$$
+
+- $P_{fuel}$ is the fuel price in €/MWh.
+- $\eta_{el}$ is the net electrical efficiency (MWh_el / MWh_fuel), which varies per plant type.
+- $P_{CO2}$ is the CO2 emission cost in €/tCO2
+- $EF_{fuel}$ is the fuel-dependent CO2 emission factor (tCO2/MWh_fuel)
+- $C_{VOM}$ is the variable operating and maintenance costs in €/MWh
+
+The same formula applies for renewables, but PV and wind are free of CO2 emission costs and fuel costs. Additionally, their variable operating and maintenance costs are close to zero, so producing energy with them is practically free.
+
+In general, this is the order from cheaper to more expensive accordint to the SRMC, which has units of €/MWh:
+
+1. PV / wind
+2. Biomass
+3. Lignite
+4. Coal
+5. Gas
+6. Gas turbine
+
+Gas turbines are considerably more expensive than gas plants, and their efficiency is usually lower, close to biomass and lignite. However, they are the fastest to activate and deactivate, making them ideal for covering short-term imbalances. 
+
+Gas and coal are sensitive to prices of fuel, with coal being cheaper in general, but it's not a rule. Coal generates more CO2 emissions than gas, so it is more affected by CO2 prices.
+
+Once the marginal cost is calculated per plant, the market settles the prices for all of the plants by organizing them from cheapest to most expensive and matching them against the demand curve. The curve resulting from ordering plants this way is known as the **merit order curve**. 
+
+### Economic landscape over a year
+
+To calculate how much each plant operator makes in a year, the MCP over that year determines the revenue in €/MWh, while the amount of energy they produce determines how much they make in total. Remember that the market and merit order determine if a plant sells energy or not.
+
+As the variable costs represent the cost of producing 1 MWh and varies per plant type, the total variable costs during the year can be calculated as the sum of the variable costs for each MWh produced.
+
+Additionally, the fixed costs and initial investment costs also contribute to the yearly profit. Of course, the investment costs are prorated over the lifespan of the plant.
 
 # TODO
 
