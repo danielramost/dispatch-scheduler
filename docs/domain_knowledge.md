@@ -108,6 +108,32 @@ This is where the "buy or make" decision comes in. A plant operator that knows w
 
 For the purpose of scheduling, a long-term contract is simply a known quantity of energy that has to be delivered at a certain price. It should not be negotiated in the market from the BKV point of view. They count on the agreed power delivery, however it could be modelled from the point of view of the plant operator as a negotiation with the market.
 
+## Demand and generation characteristics
+
+An annual supply area demand of 5,000 GWh/year equals ~416.7 GWh/month and an average continuous power of ~571 MW (5,000,000 MWh / 8,760 h). This is roughly the scale of a large German city.
+
+These average values are not enough for the simulator because demand fluctuates across the day, the week, and each season. This means that power must balance instantaneously in every 15-minute interval, and that's where the time-resolved shape (MW peaks and valleys) enter.
+
+The Load Duration Curve covered in class is a way to represent this fluctuation. It is a curve that shows the cumulative demand of a supply area over a period of time. All 8,760 hourly (or 35,040 quarter-hourly) loads sorted from highest to lowest. Left edge = peak load (P_max); right edge = minimum baseload; area under the curve = total annual energy (W_el,a).
+
+### Generation modelling
+
+Distinguishes non-dispatchable renewables, such as PV and wind, and dispatchable thermal plants, such as conventional gas/coal and renewable biomass.
+
+The slides mention some key metrics to take into consideration for the model:
+
+- Full-Load Hours (T_a): W_el,a / P_r (equivalent hours at 100% rated power to produce annual energy).
+- Level of Utilization / Capacity Factor (m): P' / P_r = T_a / 8,760 h.
+- Guaranteed Power (gesicherte Leistung): Reliable capacity during worst-case peak demand.
+
+Nuclear, coal, and gas have high levels of utilization, and hence, high percentages of guaranteed power. Renewables on the other hand have very low levels of utilization, and hence, very low percentages of guaranteed power. A special case of renewable are biomass plants, which sit in the middle between the two.
+
+The residual load is what remains after subtracting the renewable generation from the total demand. It can be written as: 
+
+Residual Load(t) = Total Demand(t) − PV(t) − Wind(t)
+
+A positive residual load must be covered by dispatchable power plants, storage, or by importing. A negative residual load must be covered by exporting or storage.
+
 # TODO
 
 - [ ] Update functional requirements specifying we are a TSO. The scheduling tool could help them simulate when balancing energy might be required, though the simulator could also come in handy for balancing group managers. Anyway, the professor said it should be a TSO. Keep the requirements grounded to the following one, no matter who the user is: **a simulator of dispatch scheduling**.
