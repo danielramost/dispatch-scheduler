@@ -1,0 +1,278 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [5 0 R 7 0 R 9 0 R 11 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Annots [<< /Type /Annot /Subtype /Link /Rect [45 33 331 50] /Border [0 0 0] /A << /S /URI /URI (https://www.gesetze-im-internet.de/enwg_2005/__3.html) >> >>] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3658 >>
+stream
+0.01 0.36 0.35 rg BT /F1 10 Tf 48 794 Td (SUSTAINABLE ENERGY     /     TSO SCHEDULING                                   EnWG     /     3) Tj ET
+0.07 0.16 0.24 rg BT /F0 20 Tf 48 750 Td (Who is responsible?) Tj ET
+0.01 0.36 0.35 rg BT /F1 9 Tf 48 38 Td (https://www.gesetze-im-internet.de/enwg_2005/__3.html) Tj ET
+0.01 0.36 0.35 rg BT /F1 9 Tf 490 38 Td (01   /   04) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 714 Td (A transmission system operator \(TSO\) is one type of electricity network operator. The distinction) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 697 Td (matters when assigning control, data and reporting duties in the scheduling tool.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 662 Td (How to read the German terms) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 640 Td (Electricity network operator | EnWG Section 3, point 8) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 621 Td (Betreiber von Elektrizit\344tsversorgungsnetzen covers both transmission and electricity distribution) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 604 Td (system operators. A duty addressed to every electricity network operator therefore includes the) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 587 Td (project TSO, subject to the conditions in that provision.) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 559 Td (Distribution system operator \(DSO\) | Point 9) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 540 Td (A DSO operates, maintains and, where needed, expands its distribution network. For a garage) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 523 Td (connected to a local distribution network, model that DSO as the local network operator.) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 495 Td (Transmission system operator \(TSO\) | Point 16) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 476 Td (A TSO performs the equivalent functions for the transmission network and relevant) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 459 Td (interconnections. Section 12 assigns it responsibility for managing transmission and coordinating) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 442 Td (exchanges with interconnected networks.) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 414 Td (TSO with control-area responsibility | Point 17) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 395 Td (The Act separately identifies operators responsible for control areas. Duties such as the joint) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 378 Td (report in Section 12\(2c\) expressly address this group. Check the wording of each subsection before) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 361 Td (assigning the task.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 326 Td (Scope of the project model) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 304 Td (The professor confirmed the TSO role. For the examples below, assume that the simulated TSO) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 287 Td (also has control-area responsibility. A 15-minute time step, weather forecasts and vehicle-to-grid) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 270 Td (scenarios are project design choices.) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 242 Td (Use a baseline schedule of generation, demand and exchanges. Keep the TSO's corrective) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 225 Td (actions separate so the dashboard shows which changes are needed for system security and why.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 190 Td (Reading guide) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 168 Td (Pages 2 to 4 summarise the three supplied translations. Each page separates statutory duties from) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 151 Td (proposed software features. The German provisions linked below are the legal references.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Annots [<< /Type /Annot /Subtype /Link /Rect [45 33 331 50] /Border [0 0 0] /A << /S /URI /URI (https://www.gesetze-im-internet.de/enwg_2005/__11.html) >> >>] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3972 >>
+stream
+0.01 0.36 0.35 rg BT /F1 10 Tf 48 794 Td (SUSTAINABLE ENERGY     /     TSO SCHEDULING                                   EnWG     /     11) Tj ET
+0.07 0.16 0.24 rg BT /F0 20 Tf 48 750 Td (Section 11  /  Operation of energy networks) Tj ET
+0.01 0.36 0.35 rg BT /F1 9 Tf 48 38 Td (https://www.gesetze-im-internet.de/enwg_2005/__11.html) Tj ET
+0.01 0.36 0.35 rg BT /F1 9 Tf 490 38 Td (02   /   04) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 714 Td (The central planning question is whether the network can serve demand reliably as generation and) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 697 Td (consumption change.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 662 Td (What the law requires) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 640 Td (General duties | Section 11\(1\)) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 621 Td (Operators must run and maintain networks securely, reliably and without discrimination. They) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 604 Td (must optimise, reinforce and expand them in line with demand where economically reasonable,) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 587 Td (taking account of climate-neutrality needs across sectors. Operators must cooperate when their) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 570 Td (actions may affect other networks.) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 542 Td (Peak curtailment in planning | Section 11\(2\)) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 523 Td (For network expansion calculations, an operator may assume a reduction of up to 3% of forecast) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 506 Td (annual generation for each directly connected onshore wind or solar installation. Using this) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 489 Td (assumption triggers publication, notification and documentation duties.) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 461 Td (The percentage applies to annual energy per eligible installation. It gives no general permission to) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 444 Td (curtail output in real time. Separate reporting rules apply when specified costs for reductions) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 427 Td (above 3% are included in network charges.) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 399 Td (Single bidding zone | Section 11\(2a\)) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 380 Td (TSOs must enable domestic trading within one German bidding zone. They cannot unilaterally) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 363 Td (split it through capacity allocation. If compliance appears at risk of becoming impossible, the) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 346 Td (TSO must notify the Federal Network Agency without delay in text form.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 311 Td (What to build) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 289 Td (Model one domestic bidding zone while retaining internal line limits. Test a high-wind day with) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 272 Td (heavy transfers across a constrained corridor. Display the overloaded line even if total generation) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 255 Td (matches total demand.) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 227 Td (Compare annual scenarios for new wind and solar capacity, heat pumps and EV charging. Record) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 210 Td (the forecast, eligible connection, assumed curtailment and resulting reinforcement need for each) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 193 Td (scenario.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 158 Td (Example | Annual energy versus interval power) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 136 Td (For a directly connected wind farm forecast to produce 100,000 MWh in a year, the maximum) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 119 Td (planning assumption is 3,000 MWh. A 20 MW reduction sustained for 15 minutes equals 5 MWh.) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 102 Td (Record that event separately with its operational justification.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Annots [<< /Type /Annot /Subtype /Link /Rect [45 33 331 50] /Border [0 0 0] /A << /S /URI /URI (https://www.gesetze-im-internet.de/enwg_2005/__12.html) >> >>] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4034 >>
+stream
+0.01 0.36 0.35 rg BT /F1 10 Tf 48 794 Td (SUSTAINABLE ENERGY     /     TSO SCHEDULING                                   EnWG     /     12) Tj ET
+0.07 0.16 0.24 rg BT /F0 20 Tf 48 750 Td (Section 12  /  Electricity network operator duties) Tj ET
+0.01 0.36 0.35 rg BT /F1 9 Tf 48 38 Td (https://www.gesetze-im-internet.de/enwg_2005/__12.html) Tj ET
+0.01 0.36 0.35 rg BT /F1 9 Tf 490 38 Td (03   /   04) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 714 Td (The TSO needs reliable measurements, control capability and information from neighbouring) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 697 Td (networks to manage its control area.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 662 Td (What the law requires) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 640 Td (Transmission and coordination | Sections 12\(1\), \(2\) and \(3\)) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 621 Td (TSOs must manage power transfers, account for exchanges with other systems and share) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 604 Td (information needed for coordinated operation and expansion. They must maintain sufficient) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 587 Td (transmission capability and reliability over time.) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 559 Td (Monitoring and control | Sections 12\(2a\) and \(2b\)) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 540 Td (Each electricity network operator must be able to retrieve actual feed-in and make the specified) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 523 Td (adjustments for connected generation or storage rated at least 100 kW, and for installations) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 506 Td (remotely controllable at all times by a network operator. Either criterion can qualify an installation.) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 478 Td (Operators must test these capabilities annually. Covered installations below 100 kW enter testing) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 461 Td (from 1 January 2026. DSOs pass results upstream for plausibility checks. The law also provides) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 444 Td (for corrective action if operators fail to meet their duties.) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 416 Td (Reporting and information | Sections 12\(2c\), \(4\) and \(5\)) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 397 Td (TSOs with control-area responsibility jointly submit an annual report by 30 November. Specified) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 380 Td (parties must supply necessary master, planning and real-time data on request. Operators must) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 363 Td (safeguard confidential information and meet applicable regulatory reporting duties.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 328 Td (What to build) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 306 Td (For each 15-minute interval, retain the previous forecast, latest forecast, schedule and actual) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 289 Td (measurements. Track load, wind and solar generation, planned exchanges, actual flows and) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 272 Td (control availability. Flag stale or missing measurements.) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 244 Td (Keep longer-term contracted capacity separate from short-term availability. A contracted resource) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 227 Td (may be unavailable because of a local constraint, outage or missing connection. Log requests,) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 210 Td (responses and delivered changes.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 175 Td (Example | A 100 kWh electric vehicle) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 153 Td (Battery energy in kWh does not establish a 100 kW power rating. For a garage fleet, model charger) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 136 Td (power, connection time, state of charge, departure target and permission to discharge. Confirm) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 119 Td (control arrangements and DSO limits before counting fleet capacity.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Annots [<< /Type /Annot /Subtype /Link /Rect [45 33 331 50] /Border [0 0 0] /A << /S /URI /URI (https://www.gesetze-im-internet.de/enwg_2005/__13.html) >> >>] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 4006 >>
+stream
+0.01 0.36 0.35 rg BT /F1 10 Tf 48 794 Td (SUSTAINABLE ENERGY     /     TSO SCHEDULING                                   EnWG     /     13) Tj ET
+0.07 0.16 0.24 rg BT /F0 20 Tf 48 750 Td (Section 13  /  TSO system responsibility) Tj ET
+0.01 0.36 0.35 rg BT /F1 9 Tf 48 38 Td (https://www.gesetze-im-internet.de/enwg_2005/__13.html) Tj ET
+0.01 0.36 0.35 rg BT /F1 9 Tf 490 38 Td (04   /   04) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 714 Td (When security or reliability is threatened or disrupted, the TSO has both the authority and the duty) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 697 Td (to act.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 662 Td (What the law requires) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 640 Td (Triggers and measures | Sections 13\(1\) and \(4\)) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 621 Td (Local outages, congestion or difficulty maintaining frequency, voltage or stability can trigger) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 604 Td (intervention. Options include network switching, balancing energy, redispatch, contracted changes) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 587 Td (in demand, grid reserves and capacity reserves.) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 559 Td (Selection rules | Sections 13\(1\) to \(1c\)) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 540 Td (For current- or voltage-driven active power adjustments, select the suitable market and reserve) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 523 Td (measures expected to have the lowest total cost under the statutory rules. Special imputed costs) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 506 Td (protect priority generation and govern grid reserve use. The renewable minimum factor of 5 to 15) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 489 Td (concerns the relative reduction displaced, not a percentage cap on curtailment.) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 461 Td (Escalation | Sections 13\(2\), \(3\) and \(7\)) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 442 Td (If ordinary measures cannot resolve the problem in time, TSOs must adjust or require) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 425 Td (adjustments to generation, transit and withdrawals as necessary. Account for technical minimum) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 408 Td (feed-in and effects on gas supply. Notify affected parties in advance where required and possible.) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 391 Td (Promptly explain actions to directly affected parties and the regulator.) Tj ET
+0.01 0.36 0.35 rg BT /F1 11 Tf 48 363 Td (Contracts and planning | Sections 13\(6\), \(6a\), \(9\) and \(10\)) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 344 Td (Switchable loads require transparent, non-discriminatory procurement. Special CHP agreements) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 327 Td (have separate eligibility rules. TSOs analyse vulnerabilities every two years and jointly submit a) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 310 Td (five-year congestion measures forecast with estimated costs annually by 1 July.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 275 Td (What to build) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 253 Td (Compare forecast and scheduled injections every 15 minutes. Calculate the expected line flows,) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 236 Td (identify the constraint, screen feasible actions and compare their costs and response times.) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 219 Td (Record the chosen action, residual overload and reason for escalation.) Tj ET
+0.01 0.36 0.35 rg BT /F1 14 Tf 48 184 Td (Example | A balanced system with an overloaded line) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 162 Td (Reduce generation by 20 MW upstream and increase it by 20 MW downstream. Each change) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 145 Td (represents 5 MWh over one interval. Recalculate flows to verify relief. A balanced energy schedule) Tj ET
+0.07 0.16 0.24 rg BT /F0 10.8 Tf 48 128 Td (alone cannot demonstrate voltage or frequency stability.) Tj ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000279 00000 n 
+0000000574 00000 n 
+0000004283 00000 n 
+0000004579 00000 n 
+0000008602 00000 n 
+0000008899 00000 n 
+0000012985 00000 n 
+0000013283 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+17341
+%%EOF
+1 1 obj
+<< /Type /Catalog /Pages 2 0 R  /AF [14 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 14 0 R] >> >> >>
+endobj
+13 0 obj
+<< /Length 24292 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‰jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^æjumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:66054c6b-ca89-45c3-83eb-d4b777a8ccf1   Æjumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+   jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    Ôcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnamemgpt-6.3-astragversionmgpt-6.3-astradwhenx2026-12-28T10:22:00.960491ZrallActionsIncludedÙ   §jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    tcbor•jexclusionsÅ¢estartE‡flength^‰dnamenjumbf manifestcalgfsha256dhashX qXú4'M˛’&+ ÄIˆ/íKπ‰˚ÎŒ§F80Ccpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:a71e0939-4ebc-4d28-a339-0aa94b5c20d6tclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:66054c6b-ca89-45c3-83eb-d4b777a8ccf1/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX @Á.Úí¨Î‡‰ßK+€M@Çdjô<∂,“XÅØqÖ¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX U1Ò‚«|≥‘ä˜$W&œë∫SéÀ£xªˇ¨3,Bfóhdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYã0Çá	*ÜHÜ˜†Çx0Çt10	`ÜHe 0Åá*ÜHÜ˜	†xv0t
++Éø0010	`ÜHe  û¸”≈ «;¶z#U˚ŸWË/©fQ€”ÂN¡[H¥ ú$\˜ö“	#m20261228102201.396255Z0Ä	 ®ç·÷˙‚Áº†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" —MM∫zuû#:—·h∂)~‰©ÔÄxH°ó¿ë]=ˇ0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄòVy\)jg8∫déX¯ÇV;4ÿ(ôÚØ’_=w∞?M◊Éå,u\ì¸‰åLrÊ2 %ƒ=qÏ9û∫{X"JT¥ GfÜœ¬Åmn?∫Ö÷–ÎHdyAv∏ò∂ Äô˜˜#U∑·à%öBHä≈hõa]:˜–i{>›Ær<"uöıu∫≥ÅH{L3¿UπÄÌ ec«çXhÅnoé®Ï≠' 5„Ë#ˇcA3|≈JÅ^yÓÓ˛‚èS‘’¯H,‰]¬∂äÇ|5Â"[£ìÎ““`y]¯Ø1aP3'	*UL¿å~åﬂ+˙Üî I˛ :â÷'PÙ3UäGõ}Ó‹ÃÕ‹@†‰Ä Zœ˘0‘≥pX√Ì«^®[ÎñrœˆiÇ∂ú|…®ΩèhÕ∞§út_ˆf?ÿÙÕ/uY2œ¬ƒ‹~y;`V≥¿FÕª´-‚^kî2Ä$w	5*A&Rrl≈.z˙ml9§{å…ù–}ı⁄4î°gèøõ"erVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261227170929Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261227170929Z†20270103170928Z°"0 0	+020161229170929Z°#0!0	+03¡éûnßU˝wâ˚Òë0	*ÜHÜ˜ ÇÅ V'oÿ6ªLZ=^‰ds;ÒËùÍïÂÄc=Vé›«ÈÇ∏YB+Egº¥A8„e¿`m4'ë∂»'ìp®lDÊ˝∏©◊·∆A¨Ãø;¯=•é™nåÑ‰.üwë1aåían˜ı˚(„g≥™ﬁÙgawN¡«Ó–-ˇ“Ü`:âÖ¯jõ5‰¥zûXÃù¯È∑ZUˆæMY%JQ/˜zØ.¸/q
+Wu–¬ÊÄÃUR7!)âª$¬¬<f4˙1áúÈ∏˘∆‚ ˝ùEÌázH˚≥ù;ã(ÒknªÉzWm" x¯æ∫o2Æ≥”ÛﬁGa]àã÷ÜìH:˙‹Dtë&¡Gí9_SÄK}aÙ<@l„D»øtì¥e˜√C˙kNó+YzT5˜© £µŒ∑˛ß˛1ifF8•t›é˘◊~/∏µÊ.uê2∆Í"3@í2ªÉâV	÷∑1ú…ÏËÕ.„Míÿ⁄4kd˛ÔÏ˚záZÑ)_=I¥Q”Û∫dO·‚†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ˆY e´ˆ_i*K Ì¡¡äËïI5Ö|†%Yú˘Oo/Nz¿Å÷„»ÙBÕ€xÔf•z6QÒMÇN£í‡7”GfC2Ó±mH∞5BUº∞◊íﬂáßâ≤¢Q∑AÚ˘p<A∫ÂS–x8§≥7€î±ãÁ!o˜£ÃüurŸ¶¥‡≥PUV nÌÿ∏‚∂õ4£íp[Ê˚øøE†_õ+Ô{ƒYãiËáa‚o‰FºØ‚8ÂôÃp◊NöÊµ∞πõÔ´ï¡PùÄ|ÛjGR√F≠Ω#ªÃO	f:“M+ñ6ò;hÏ±À%Ó«u^ñO}ï-¨ï6xR©ø;dÄı®Ee]◊ùﬂÔw˚
+endstream
+endobj
+14 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 13 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+1 1
+0000017668 00001 n 
+13 2
+0000017803 00000 n 
+0000042198 00000 n 
+trailer
+<< /Size 15 /Root 1 1 R /Prev 17341 >>
+startxref
+42394
+%%EOF
