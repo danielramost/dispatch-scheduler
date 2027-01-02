@@ -94,7 +94,7 @@ As the prices vary per availability of renewables or a dispatchable plant antici
 
 The producers interested in selling energy in the market are sorted from the cheapest to more expensive. Each producer should calculate their marginal cost, which indicates how much it costs a producer to generate one additional MWh of electricity.
 
-Depending on the demand curve, not all of the producers will have to step in and generate energy. This is what makes it possible to have varying prices across the day, and allows the cheapest producers to be more profitable. In theory, this also incetivizes the producer to reduce their marginal cost to remain competitive.
+Depending on the demand curve, not all of the producers will have to step in and generate energy. This is what makes it possible to have varying prices across the day, and allows the cheapest producers to be more profitable. In theory, this also incentivizes the producer to reduce their marginal cost to remain competitive.
 
 ### Long-term contracts
 
@@ -109,6 +109,10 @@ For the purpose of scheduling, a long-term contract is simply a known quantity o
 ### Fahrplan
 
 Once the day-ahead prices have been defined and the generators know their commitments, each balancing group submits a schedule (Fahrplan in German) to the TSO. This schedule indicates how much energy is expected to be generated, sold, purchased, and consumed in each **15-minute interval** of the next day.
+
+One important detail to keep in mind is that a balancing group manager acts as a producer, consumer, or trader in the energy markets, but as BKV manager for the TSO. A plant generator, energy supplier, or trader can be balancing groups themselves, and try to secure contracts to cover their estimated demand and sell any remaining energy.
+
+It's also possible that smaller players group below a single BKV which trades the combined needs and available energy from its members in the market and report to the TSO, but each member will be either a producer or consumer and might have or not supply contracts with low-level customers.
 
 ## Demand and generation characteristics
 
