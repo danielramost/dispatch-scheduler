@@ -4,7 +4,7 @@
 - [x] Understand electricity market participants and their interactions
 - [x] Understand balancing groups and scheduling responsibilities
 - [X] Understand long-term, day-ahead and intraday scheduling
-- [-] Understand balancing energy and reserve markets
+- [X] Understand balancing energy and reserve markets
 - [ ] Select a realistic German supply area
 - [ ] Establish system boundaries, inputs and outputs
 - [ ] Define and decompose functional requirements
@@ -108,7 +108,7 @@ For the purpose of scheduling, a long-term contract is simply a known quantity o
 
 ### Fahrplan
 
-Once the day-ahead prices have been defined and the generators know their commitments, they submit a schedule (Fahrplan in German) to the TSO. This schedule indicates how much energy they plan to generate in each **15-minute interval** of the next day.
+Once the day-ahead prices have been defined and the generators know their commitments, each balancing group submits a schedule (Fahrplan in German) to the TSO. This schedule indicates how much energy is expected to be generated, sold, purchased, and consumed in each **15-minute interval** of the next day.
 
 ## Demand and generation characteristics
 
